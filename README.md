@@ -8,6 +8,8 @@ OnCallAlert's infrastructure.
 
 Works with Terraform, OpenTofu and Pulumi (see [Pulumi](#pulumi)).
 
+[OnCallAlert](https://oncallalert.dev) is self-hosted or cloud on-call alerting: schedules, escalations, Prometheus/Grafana/Datadog webhooks, native mobile apps with DND override and a dead-man's switch. No server yet? [Get a free self-hosted key](https://oncallalert.dev/trial). Setup guide: [docs/iac](https://oncallalert.dev/docs/markdown/iac.md).
+
 ## Requirements
 
 - An OnCallAlert server **v2.1.0 or newer**. This is needed for the `viewer` and `owner` user roles (the `role`
@@ -99,6 +101,16 @@ This generates a local SDK for your project's language. Configure it with `oncal
 `oncallalert:token` (`pulumi config set --secret oncallalert:token ...`), or the same `ONCALLALERT_URL` /
 `ONCALLALERT_TOKEN` environment variables. See Pulumi's
 [Any Terraform Provider](https://www.pulumi.com/registry/packages/terraform-provider/) docs.
+
+## Feedback
+
+Using this in production? Open an [issue](https://github.com/OnCallAlert/terraform-provider-oncallalert/issues) and tell us how you use it. The provider sends nothing to us; it only talks to your own server.
+
+## Related
+
+- [OnCallAlert server and docs](https://oncallalert.dev/docs), [free self-hosted key](https://oncallalert.dev/trial), [status](https://status.oncallalert.dev)
+- [oncallalert-mcp](https://github.com/OnCallAlert/oncallalert-mcp): MCP server so AI assistants can read your alerts and schedules
+- [Provider on the Terraform Registry](https://registry.terraform.io/providers/OnCallAlert/oncallalert/latest)
 
 ## Development
 
